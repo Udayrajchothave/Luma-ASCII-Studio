@@ -43,26 +43,6 @@ The app uses standard browser APIs. It needs no package installation, API key or
 
 Edit the source files at the root and in `css` and `js`. Run `py tools/build_offline.py` on Windows or `python3 tools/build_offline.py` on macOS/Linux to refresh the portable copy before committing. The build uses the Python standard library and overwrites the portable copy. The README preview is separate.
 
-## Upload to GitHub
-
-Create an empty repository named `Luma-ASCII-Studio` at [github.com/new](https://github.com/new). Leave the README, license and .gitignore options unselected. Pick the visibility you want.
-
-Open PowerShell inside the extracted folder that contains `index.html`. Replace `YOUR_USERNAME` with your GitHub username. These commands assume Git is installed and configured.
-
-```powershell
-git init
-git add .
-git status
-git commit -m "Add Luma ASCII Studio"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/Luma-ASCII-Studio.git
-git push -u origin main
-```
-
-Check the staged file list before committing. Keep private photos and test videos outside the repository. Sign in to GitHub if Git prompts you.
-
-Alternatively, upload the extracted files and folders through the GitHub website. Keep `index.html` at the repository root. Preserve the relative folders for scripts, styles and assets.
-
 ## Optional GitHub Pages hosting
 
 If you want to publish the app as a website, open the repository's **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save. Use the site URL shown by GitHub when deployment finishes. Check the site's visibility before publishing.
